@@ -1,0 +1,15 @@
+# Packet Tracer
+*.pkt.bak
+*.pka.bak
+~$*
+.pt_backup/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
